@@ -114,6 +114,14 @@
 </svelte:head>
 
 <main>
+    <div class="flex items-start xl:px-20 max-xl:px-6 w-full gap-2 sticky top-0 bg-black z-100">
+        <p class="px-5 py-1 yellow-effect text-black [clip-path:polygon(0_0,100%_0,85%_100%,0_100%)]"><b>Note</b></p>
+        <p class="bg-black w-full py-1">
+            This site will no longer be updated and will go down in January. You may use
+                <a href="https://www.cardkaizoku.com/spoilers" target="_blank" class="underline">cardkaizoku</a> or
+                <a href="https://oplaytcg.com/en/spoilers" target="_blank" class="underline">oplaytcg</a> as a replacement.
+        </p>
+    </div>
 	<Header />
 	{#if loading}
 		<div class="flex w-full justify-around p-10">
